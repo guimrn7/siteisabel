@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>NAO CLIQUE</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 100px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 18px;
+            cursor: pointer;
+            background-color: red;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+        button:hover {
+            background-color: green;
+        }
+        #mensagem {
+            margin-top: 20px;
+            font-size: 18px;
+            color: purple;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>ATENÇÃO, NAO CLIQUE NO BOTAO ABAIXO</h1>
+    <button onclick="mostrarMensagem()">NÃO CLIQUE</button>
+
+    <!-- Aqui a mensagem vai aparecer -->
+    <div id="mensagem"></div>
+
+    <script>
+        function mostrarMensagem() {
+            document.getElementById("mensagem").innerText = "Parabéns PCD, eu disse pra nao clicar e você clicou, ou seja, vc é pau mandado e vc ficou 2% mais idiota por provavelmente nesse momento estar esbolsando alguma reaçao facial de riso.";
+        }
+    </script>
+</body>
+</html>
